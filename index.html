@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEPX — Future of Footwear</title>
+    <meta name="description"
+        content="STEPX — Bold, futuristic sneakers for the next generation. Step into the future with premium streetwear footwear.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-logo">STEP<span class="accent">X</span></span>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">STEP<span class="accent">X</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#drops" class="nav-link">Drops</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#collection" class="nav-link">Collection</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-cart" id="navCartBtn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">🔥 NEW DROP — SS26 COLLECTION</div>
+            <h1 class="hero-title">
+                <span class="hero-line">STEP INTO</span>
+                <span class="hero-line hero-line-accent">THE FUTURE<span class="blink">_</span></span>
+            </h1>
+            <p class="hero-subtitle">Bold sneakers for those who refuse to blend in. Engineered for the next generation
+                of streetwear icons.</p>
+            <div class="hero-actions">
+                <a href="#drops" class="btn btn-primary">
+                    <span>SHOP DROPS</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-outline">OUR STORY</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="50">0</span><span class="accent">K+</span>
+                    <span class="hero-stat-label">Pairs Sold</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="120">0</span><span class="accent">+</span>
+                    <span class="hero-stat-label">Countries</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number" data-target="4.9">0</span><span class="accent">★</span>
+                    <span class="hero-stat-label">Avg Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-shoe-container">
+                <div class="hero-shoe-glow"></div>
+                <svg class="hero-shoe-svg" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="shoeGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#a855f7" />
+                            <stop offset="50%" style="stop-color:#6366f1" />
+                            <stop offset="100%" style="stop-color:#06b6d4" />
+                        </linearGradient>
+                        <linearGradient id="soleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#06b6d4" />
+                            <stop offset="100%" style="stop-color:#a855f7" />
+                        </linearGradient>
+                        <filter id="glow1">
+                            <feGaussianBlur stdDeviation="4" result="coloredBlur" />
+                            <feMerge>
+                                <feMergeNode in="coloredBlur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <path
+                        d="M80,300 Q60,290 70,270 L140,260 Q200,255 300,255 Q420,255 500,265 L530,275 Q545,285 530,300 Q510,315 400,320 Q280,325 160,318 Q100,315 80,300Z"
+                        fill="url(#soleGrad)" opacity="0.9" />
+                    <path
+                        d="M90,285 Q80,275 85,265 L150,250 Q220,242 310,242 Q430,242 505,252 L530,262 Q540,272 525,285 Q500,298 390,305 Q270,310 155,303 Q110,298 90,285Z"
+                        fill="#1a1a2e" stroke="url(#shoeGrad1)" stroke-width="1.5" />
+                    <path
+                        d="M120,255 Q110,220 130,180 Q150,140 200,120 Q250,100 310,105 Q370,110 420,140 Q460,165 480,200 Q500,240 510,255"
+                        fill="#0d0d1a" stroke="url(#shoeGrad1)" stroke-width="2" />
+                    <path d="M200,120 Q210,80 250,60 Q280,50 310,55 Q340,60 350,80 Q355,100 340,120" fill="#12122a"
+                        stroke="url(#shoeGrad1)" stroke-width="1.5" />
+                    <path d="M160,240 Q200,200 280,180 Q360,165 440,200" fill="none" stroke="url(#shoeGrad1)"
+                        stroke-width="2" filter="url(#glow1)" opacity="0.7" />
+                    <path d="M180,230 Q220,195 300,180 Q380,168 450,195" fill="none" stroke="#a855f7" stroke-width="1"
+                        opacity="0.4" />
+                    <path d="M140,250 Q190,215 270,195 Q370,178 470,210" fill="none" stroke="#06b6d4" stroke-width="1"
+                        opacity="0.3" />
+                    <circle cx="240" cy="105" r="4" fill="#a855f7" filter="url(#glow1)" opacity="0.8" />
+                    <circle cx="270" cy="95" r="4" fill="#6366f1" filter="url(#glow1)" opacity="0.8" />
+                    <circle cx="300" cy="92" r="4" fill="#06b6d4" filter="url(#glow1)" opacity="0.8" />
+                    <circle cx="330" cy="98" r="4" fill="#6366f1" filter="url(#glow1)" opacity="0.8" />
+                    <text x="280" y="220" font-family="Outfit, sans-serif" font-weight="900" font-size="28"
+                        fill="url(#shoeGrad1)" text-anchor="middle" opacity="0.6">STEPX</text>
+                </svg>
+                <div class="hero-shoe-shadow"></div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>STEPX</span><span class="marquee-dot">◆</span>
+                <span>FUTURE FOOTWEAR</span><span class="marquee-dot">◆</span>
+                <span>LIMITED DROPS</span><span class="marquee-dot">◆</span>
+                <span>BOLD BY DEFAULT</span><span class="marquee-dot">◆</span>
+                <span>NEXT GEN</span><span class="marquee-dot">◆</span>
+                <span>STEPX</span><span class="marquee-dot">◆</span>
+                <span>FUTURE FOOTWEAR</span><span class="marquee-dot">◆</span>
+                <span>LIMITED DROPS</span><span class="marquee-dot">◆</span>
+                <span>BOLD BY DEFAULT</span><span class="marquee-dot">◆</span>
+                <span>NEXT GEN</span><span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Drops -->
+    <section class="drops" id="drops">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// LATEST DROPS</span>
+                <h2 class="section-title">TRENDING <span class="accent">NOW</span></h2>
+                <p class="section-subtitle">Limited edition drops, available only while they last. Each pair is a
+                    statement.</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-tilt>
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image" style="--card-accent: #a855f7;">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#a855f7" />
+                                    <stop offset="100%" style="stop-color:#6366f1" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M40,150 Q30,140 35,130 L70,125 Q110,120 155,120 Q220,120 260,127 L275,132 Q282,138 275,148 Q260,157 200,160 Q140,162 80,158 Q50,156 40,150Z"
+                                fill="url(#pg1)" opacity="0.9" />
+                            <path
+                                d="M50,140 Q45,125 55,105 Q65,85 95,75 Q125,65 155,67 Q185,70 210,85 Q230,97 240,115 Q248,130 252,140"
+                                fill="#0d0d1a" stroke="url(#pg1)" stroke-width="2" />
+                            <path d="M100,75 Q105,55 125,45 Q140,40 155,42 Q168,45 172,55 Q175,65 168,75" fill="#12122a"
+                                stroke="url(#pg1)" stroke-width="1.5" />
+                            <path d="M75,135 Q100,115 145,105 Q190,98 230,115" fill="none" stroke="#a855f7"
+                                stroke-width="1.5" opacity="0.6" />
+                            <circle cx="125" cy="62" r="3" fill="#a855f7" opacity="0.8" />
+                            <circle cx="143" cy="55" r="3" fill="#8b5cf6" opacity="0.8" />
+                            <circle cx="160" cy="57" r="3" fill="#6366f1" opacity="0.8" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">PHANTOM X1</h3>
+                        <p class="product-tagline">Shadow Edition</p>
+                        <div class="product-footer">
+                            <span class="product-price">$219</span>
+                            <button class="product-btn" data-product="PHANTOM X1" data-price="219">ADD TO CART <svg
+                                    width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-tilt>
+                    <div class="product-badge hot">🔥 HOT</div>
+                    <div class="product-image" style="--card-accent: #06b6d4;">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#06b6d4" />
+                                    <stop offset="100%" style="stop-color:#22d3ee" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M40,150 Q30,140 35,130 L70,125 Q110,120 155,120 Q220,120 260,127 L275,132 Q282,138 275,148 Q260,157 200,160 Q140,162 80,158 Q50,156 40,150Z"
+                                fill="url(#pg2)" opacity="0.9" />
+                            <path
+                                d="M50,140 Q45,125 55,105 Q65,85 95,75 Q125,65 155,67 Q185,70 210,85 Q230,97 240,115 Q248,130 252,140"
+                                fill="#0d0d1a" stroke="url(#pg2)" stroke-width="2" />
+                            <path d="M100,75 Q105,55 125,45 Q140,40 155,42 Q168,45 172,55 Q175,65 168,75" fill="#12122a"
+                                stroke="url(#pg2)" stroke-width="1.5" />
+                            <path d="M75,135 Q100,115 145,105 Q190,98 230,115" fill="none" stroke="#06b6d4"
+                                stroke-width="1.5" opacity="0.6" />
+                            <path d="M80,128 Q110,110 150,102 Q195,95 235,110" fill="none" stroke="#22d3ee"
+                                stroke-width="1" opacity="0.3" />
+                            <circle cx="125" cy="62" r="3" fill="#06b6d4" opacity="0.8" />
+                            <circle cx="143" cy="55" r="3" fill="#0ea5e9" opacity="0.8" />
+                            <circle cx="160" cy="57" r="3" fill="#22d3ee" opacity="0.8" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">NEON SURGE</h3>
+                        <p class="product-tagline">Electric Cyan</p>
+                        <div class="product-footer">
+                            <span class="product-price">$249</span>
+                            <button class="product-btn" data-product="NEON SURGE" data-price="249">ADD TO CART <svg
+                                    width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-tilt>
+                    <div class="product-badge sold">SOLD OUT</div>
+                    <div class="product-image" style="--card-accent: #f43f5e;">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="pg3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#f43f5e" />
+                                    <stop offset="100%" style="stop-color:#ec4899" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M40,150 Q30,140 35,130 L70,125 Q110,120 155,120 Q220,120 260,127 L275,132 Q282,138 275,148 Q260,157 200,160 Q140,162 80,158 Q50,156 40,150Z"
+                                fill="url(#pg3)" opacity="0.9" />
+                            <path
+                                d="M50,140 Q45,125 55,105 Q65,85 95,75 Q125,65 155,67 Q185,70 210,85 Q230,97 240,115 Q248,130 252,140"
+                                fill="#0d0d1a" stroke="url(#pg3)" stroke-width="2" />
+                            <path d="M100,75 Q105,55 125,45 Q140,40 155,42 Q168,45 172,55 Q175,65 168,75" fill="#12122a"
+                                stroke="url(#pg3)" stroke-width="1.5" />
+                            <path d="M75,135 Q100,115 145,105 Q190,98 230,115" fill="none" stroke="#f43f5e"
+                                stroke-width="1.5" opacity="0.6" />
+                            <circle cx="125" cy="62" r="3" fill="#f43f5e" opacity="0.8" />
+                            <circle cx="143" cy="55" r="3" fill="#e11d48" opacity="0.8" />
+                            <circle cx="160" cy="57" r="3" fill="#ec4899" opacity="0.8" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">AURORA V2</h3>
+                        <p class="product-tagline">Rose Flame</p>
+                        <div class="product-footer">
+                            <span class="product-price">$289</span>
+                            <button class="product-btn" disabled data-product="AURORA V2" data-price="289">SOLD
+                                OUT</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-tilt>
+                    <div class="product-badge">LIMITED</div>
+                    <div class="product-image" style="--card-accent: #f59e0b;">
+                        <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="pg4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#f59e0b" />
+                                    <stop offset="100%" style="stop-color:#ef4444" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M40,150 Q30,140 35,130 L70,125 Q110,120 155,120 Q220,120 260,127 L275,132 Q282,138 275,148 Q260,157 200,160 Q140,162 80,158 Q50,156 40,150Z"
+                                fill="url(#pg4)" opacity="0.9" />
+                            <path
+                                d="M50,140 Q45,125 55,105 Q65,85 95,75 Q125,65 155,67 Q185,70 210,85 Q230,97 240,115 Q248,130 252,140"
+                                fill="#0d0d1a" stroke="url(#pg4)" stroke-width="2" />
+                            <path d="M100,75 Q105,55 125,45 Q140,40 155,42 Q168,45 172,55 Q175,65 168,75" fill="#12122a"
+                                stroke="url(#pg4)" stroke-width="1.5" />
+                            <path d="M75,135 Q100,115 145,105 Q190,98 230,115" fill="none" stroke="#f59e0b"
+                                stroke-width="1.5" opacity="0.6" />
+                            <circle cx="125" cy="62" r="3" fill="#f59e0b" opacity="0.8" />
+                            <circle cx="143" cy="55" r="3" fill="#f97316" opacity="0.8" />
+                            <circle cx="160" cy="57" r="3" fill="#ef4444" opacity="0.8" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">BLAZE GT</h3>
+                        <p class="product-tagline">Solar Flare</p>
+                        <div class="product-footer">
+                            <span class="product-price">$259</span>
+                            <button class="product-btn" data-product="BLAZE GT" data-price="259">ADD TO CART <svg
+                                    width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-block">
+                        <div class="about-image-inner">
+                            <div class="about-glitch-text">STEP<span class="accent">X</span></div>
+                            <div class="about-year">EST. 2024</div>
+                        </div>
+                    </div>
+                    <div class="about-float-card">
+                        <span class="about-float-icon">⚡</span>
+                        <span>Designed for the bold</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">// WHO WE ARE</span>
+                    <h2 class="section-title">NOT JUST <span class="accent">SHOES</span>.<br>A MOVEMENT.</h2>
+                    <p class="about-text">STEPX was born from the streets, designed in the future. We don't follow
+                        trends — we ignite them. Every pair is engineered with cutting-edge materials and bold
+                        aesthetics that scream individuality.</p>
+                    <p class="about-text">Our mission is simple: <strong>make footwear that's as fearless as the people
+                            who wear it.</strong></p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🧬</div>
+                            <div>
+                                <h4>Bio-Engineered Comfort</h4>
+                                <p>Adaptive foam that molds to your unique stride</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">♻️</div>
+                            <div>
+                                <h4>Sustainable Future</h4>
+                                <p>70% recycled materials, zero compromises</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">🎨</div>
+                            <div>
+                                <h4>Artist Collabs</h4>
+                                <p>Exclusive drops with underground creatives</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Showcase -->
+    <section class="collection" id="collection">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// THE VAULT</span>
+                <h2 class="section-title">FULL <span class="accent">COLLECTION</span></h2>
+            </div>
+            <div class="collection-categories">
+                <button class="cat-btn active" data-category="all">ALL</button>
+                <button class="cat-btn" data-category="high">HIGH TOPS</button>
+                <button class="cat-btn" data-category="low">LOW TOPS</button>
+                <button class="cat-btn" data-category="limited">LIMITED</button>
+            </div>
+            <div class="collection-grid" id="collectionGrid">
+                <div class="collection-item" data-category="high">
+                    <div class="collection-item-image" style="--ci-color: #a855f7;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>PHANTOM X1</h4>
+                    <p>$219</p>
+                </div>
+                <div class="collection-item" data-category="low">
+                    <div class="collection-item-image" style="--ci-color: #06b6d4;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>NEON SURGE</h4>
+                    <p>$249</p>
+                </div>
+                <div class="collection-item" data-category="limited">
+                    <div class="collection-item-image" style="--ci-color: #f43f5e;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>AURORA V2</h4>
+                    <p>$289</p>
+                </div>
+                <div class="collection-item" data-category="high">
+                    <div class="collection-item-image" style="--ci-color: #f59e0b;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>BLAZE GT</h4>
+                    <p>$259</p>
+                </div>
+                <div class="collection-item" data-category="low">
+                    <div class="collection-item-image" style="--ci-color: #10b981;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>VERTEX LOW</h4>
+                    <p>$199</p>
+                </div>
+                <div class="collection-item" data-category="limited">
+                    <div class="collection-item-image" style="--ci-color: #8b5cf6;"><span
+                            class="collection-item-icon">👟</span></div>
+                    <h4>OBSIDIAN LTD</h4>
+                    <p>$349</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="reviews" id="reviews">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">// COMMUNITY LOVE</span>
+                <h2 class="section-title">WHAT THEY <span class="accent">SAY</span></h2>
+            </div>
+            <div class="reviews-slider" id="reviewsSlider">
+                <div class="review-card active">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"STEPX changed the game for me. The PHANTOM X1s are the most comfortable and
+                        fire sneakers I've ever owned. All my friends want a pair now."</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="--av-color: #a855f7;">J</div>
+                        <div><strong>Jordan K.</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"I bought the NEON SURGE on drop day and I haven't taken them off since. The
+                        quality is next level—these feel like walking on clouds made of the future."</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="--av-color: #06b6d4;">M</div>
+                        <div><strong>Maya S.</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The attention to detail on these shoes is insane. STEPX isn't just a
+                        brand—it's a whole lifestyle. 100% copping every drop from now on."</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="--av-color: #f43f5e;">A</div>
+                        <div><strong>Alex T.</strong><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-nav">
+                <button class="review-nav-btn active" data-index="0"></button>
+                <button class="review-nav-btn" data-index="1"></button>
+                <button class="review-nav-btn" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / CTA -->
+    <section class="newsletter">
+        <div class="section-container">
+            <div class="newsletter-box">
+                <div class="newsletter-glow"></div>
+                <h2 class="newsletter-title">GET EARLY<br><span class="accent">ACCESS</span></h2>
+                <p class="newsletter-text">Be the first to know about exclusive drops, collabs, and members-only offers.
+                    Join the STEPX inner circle.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="newsletter-input-wrapper">
+                        <input type="email" placeholder="your@email.com" class="newsletter-input" required
+                            id="emailInput">
+                        <button type="submit" class="newsletter-btn">JOIN NOW</button>
+                    </div>
+                    <span class="newsletter-note">No spam. Just heat. 🔥</span>
+                </form>
+                <div class="newsletter-success" id="newsletterSuccess">
+                    <span>✅ You're in! Welcome to the future.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">STEP<span class="accent">X</span></a>
+                    <p class="footer-tagline">Bold by default. Future by design.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg></a>
+                        <a href="#" class="social-link" aria-label="Twitter/X"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M13.232 10.768L20 4" />
+                            </svg></a>
+                        <a href="#" class="social-link" aria-label="TikTok"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5" />
+                            </svg></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z" />
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#drops">New Drops</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 STEPX. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>YOUR CART</h3>
+            <button class="cart-close" id="cartClose"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty"><span>🛒</span>
+                <p>Your cart is empty</p><a href="#drops" class="btn btn-primary btn-sm" id="cartShopBtn">SHOP NOW</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+            <button class="btn btn-primary btn-full">CHECKOUT</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
